@@ -10,7 +10,16 @@ public class HomepageViewModel
 
     public NavCardList PrimaryItems()
     {
-        if (FeaturedEvents is null || FeaturedEvents.Count < 3)
+
+        if (FeaturedEvents is null)
+        {
+            return new NavCardList()
+            {
+                Items = new List<NavCard>()
+            };
+        }
+
+        if (FeaturedEvents.Count < 3)
         {
             return new NavCardList()
             {

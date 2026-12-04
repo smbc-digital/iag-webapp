@@ -1,5 +1,6 @@
 namespace StockportWebapp.Controllers;
 
+[ResponseCache(Location = ResponseCacheLocation.None, Duration = 0, NoStore = true)]
 public class SearchController(IApplicationConfiguration config, BusinessId businessId) : Controller
 {
     private readonly IApplicationConfiguration _config = config;

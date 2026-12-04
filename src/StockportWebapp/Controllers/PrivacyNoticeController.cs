@@ -1,5 +1,6 @@
 ﻿namespace StockportWebapp.Controllers;
 
+[ResponseCache(Location = ResponseCacheLocation.Any, Duration = Cache.Long)]
 public class PrivacyNoticeController(IProcessedContentRepository repository) : Controller
 {
     private readonly IProcessedContentRepository _repository = repository;

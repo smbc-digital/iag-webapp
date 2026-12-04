@@ -1,5 +1,6 @@
 namespace StockportWebapp.Controllers;
 
+[ResponseCache(Location = ResponseCacheLocation.Any, Duration = Cache.Medium)]
 public class DocumentController(IDocumentPageRepository documentPageRepository,
                                 IContactUsMessageTagParser contactUsMessageParser) : Controller
 {
