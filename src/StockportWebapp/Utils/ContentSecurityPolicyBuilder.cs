@@ -129,6 +129,7 @@ public class ContentSecurityPolicyBuilder
             .AddSource("cdn.jsdelivr.net", true)
             .AddSource("https://img.freepik.com/free-vector/")
             .AddSource("live-iag-static-assets.s3.eu-west-1.amazonaws.com/")
+            .AddSource("prod-cloudservices-origin.smbcdigital.net/")
             .Finish());
 
     private void BuildStyleSource() =>
