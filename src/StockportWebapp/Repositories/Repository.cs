@@ -20,6 +20,9 @@ public class Repository : IRepository
     public async Task<HttpResponse> Get<T>(string slug = "", List<Query> queries = null) =>
         HttpResponse.Build<T>(await _httpClient.Get(_urlGenerator.UrlFor<T>(slug, queries), _authenticationHeaders));
 
+    public async Task<HttpResponse> GetSitewideAlerts() =>
+        HttpResponse.Build<List<Alert>>(await _httpClient.Get(_urlGenerator.SitewideAlertsUrl(), _authenticationHeaders));
+
     public async Task<HttpResponse> Put<T>(HttpContent content, string slug = "") =>
         await _httpClient.PutAsync(_urlGenerator.UrlFor<T>(slug), content, _authenticationHeaders);
 

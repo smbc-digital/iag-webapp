@@ -1,0 +1,9 @@
+@model IEnumerable<Alert>
+
+@if (Model is not null)
+{
+    foreach (Alert alert in Model)
+    {
+        <partial name="DisplayTemplates/Alert" model="alert" />
+    }
+}

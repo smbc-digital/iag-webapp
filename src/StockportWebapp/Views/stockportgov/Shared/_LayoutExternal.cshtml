@@ -37,6 +37,7 @@
         <partial name=TagManager/TagManager />
         <partial name=TagManager/TagManagerNoScript />
         <partial name=HeaderExternal model=true />
+        @await Component.InvokeAsync("SitewideAlerts")
 
         <main id="content">
             @RenderBody()

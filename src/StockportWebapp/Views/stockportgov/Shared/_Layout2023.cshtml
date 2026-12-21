@@ -75,6 +75,7 @@
             <partial name=Header2023 model=true />
         }
 
+        @await Component.InvokeAsync("SitewideAlerts")
         @RenderSection("Breadcrumbs", false)
         <main id="content">
             @RenderBody()

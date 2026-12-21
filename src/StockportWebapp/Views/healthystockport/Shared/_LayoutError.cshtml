@@ -20,6 +20,7 @@
 
     <body class="@(string.Concat("type-", ViewContext.RouteData.Values["controller"].ToString().ToLower()))">
         <partial name=Header />
+        @await Component.InvokeAsync("SitewideAlerts")
         @RenderBody()
         <div id="error-footer">
             <distributed-cache name=footer-hs expires-after=@TimeSpan.FromMinutes(ApplicationConfiguration.GetFooterCache(BusinessId.ToString())) enabled=true>

@@ -92,6 +92,7 @@ internal class Program
 
         services.AddRazorPages();
         services.AddHttpContextAccessor();
+        services.AddMemoryCache();
 
         services.AddSingleton(new CurrentEnvironment(appEnvironmentName));
         services.AddTransient(p => new HostHelper(p.GetService<CurrentEnvironment>()));

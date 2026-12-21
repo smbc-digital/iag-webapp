@@ -61,6 +61,9 @@ public class UrlGenerator(IApplicationConfiguration config, BusinessId businessI
         return url;
     }
 
+    public string SitewideAlertsUrl() =>
+        string.Concat(_config.GetContentApiUri().ToString().TrimEnd('/'), "/v1/", _businessId, "/alerts");
+
     public string UrlForLimit<T>(int limit) =>
         string.Concat(_config.GetContentApiUri(), _businessId, "/", _urls[typeof(T)], "/latest/",
             limit.ToString());

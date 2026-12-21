@@ -43,6 +43,7 @@
 
     <body class="container-layout-free type-article">
         <partial name=Header />
+        @await Component.InvokeAsync("SitewideAlerts")
         <div class="l-background" data-cy="homepage">
             <div class="grid-container l-background-holder">
                 <div class="l-container l-body-container l-body-container-mobile">

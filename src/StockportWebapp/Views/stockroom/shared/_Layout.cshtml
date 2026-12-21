@@ -43,6 +43,7 @@
     <distributed-cache name=headerStockroom expires-after=@TimeSpan.FromMinutes(ApplicationConfiguration.GetHeaderCache(BusinessId.ToString())) enabled=true>
         @await Component.InvokeAsync("Header")
     </distributed-cache>
+    @await Component.InvokeAsync("SitewideAlerts")
         
     <script>
         document.addEventListener("DOMContentLoaded", () => {
