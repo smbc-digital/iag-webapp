@@ -10,11 +10,12 @@
 }
 
 <div class="grid-container-full-width">
-    @section Breadcrumbs {
+    <partial name="GlobalAlerts" model='topic.Alerts' />
+    @* @section Breadcrumbs { *@
         <div class="grid-container-full-width">
             <partial name="TopicBreadcrumb" model='topic.Breadcrumbs'/>
         </div>
-    }
+    @* } *@
 
     <section class="topic-title" data-cy="title-and-summary">
         <div class="grid-container">
@@ -33,7 +34,7 @@
         </div>
     </section>
 
-    <partial name="GlobalAlerts" model='topic.Alerts' />
+    
     <partial name="TopTasks" model='topic.FeaturedTasks' />
     <partial name="TopicPrimaryItems"/>
 
