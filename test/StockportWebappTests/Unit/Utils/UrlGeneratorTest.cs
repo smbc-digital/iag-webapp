@@ -113,6 +113,16 @@ public class UrlGeneratorTest
     }
 
     [Fact]
+    public void ItReturnsUrlForSitewideAlerts()
+    {
+        // Act
+        string url = _urlGenerator.SitewideAlertsUrl();
+
+        // Assert
+        Assert.Equal("http://localhost.com/v1/test-id/alerts", url);
+    }
+
+    [Fact]
     public void ItReturnsUrlForEventCalendar()
     {
         // Act
